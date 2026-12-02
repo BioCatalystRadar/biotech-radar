@@ -1,5 +1,16 @@
 [
   {
+    "id": "f24297021cd6143579",
+    "ticker": "IBRX",
+    "nct_id": "NCT06710288",
+    "field": "Recruitment status",
+    "before": "RECRUITING",
+    "after": "ACTIVE_NOT_RECRUITING",
+    "detected_at": "2026-12-02T07:58:22Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT06710288"
+  },
+  {
     "id": "0a60ef6b52707354b8",
     "ticker": "BNTX",
     "nct_id": "NCT06841055",
