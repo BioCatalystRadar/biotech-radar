@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>BioCatalyst Radar Changes</title>
 <description>Public registry and SEC XBRL snapshot differences; check primary sources.</description>
-<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$BNTX Estimated primary completion moved later NCT06892548</title>
+<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$BNTX Estimated primary completion moved earlier NCT05968326</title>
+<guid isPermaLink="false">88ed2441f017256884</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-88ed2441f017256884</link><description>Before: 2031-01-01; After: 2030-08-13. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT05968326</description>
+<pubDate>Fri, 04 Dec 2026 19:03:16 +0000</pubDate></item>
+<item><title>$BNTX Estimated primary completion moved later NCT06892548</title>
 <guid isPermaLink="false">a2a5a3304192aadcee</guid>
 <link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-a2a5a3304192aadcee</link><description>Before: 2028-09; After: 2030-05. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT06892548</description>
 <pubDate>Fri, 04 Dec 2026 09:40:03 +0000</pubDate></item>

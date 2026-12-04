@@ -1,5 +1,16 @@
 [
   {
+    "id": "88ed2441f017256884",
+    "ticker": "BNTX",
+    "nct_id": "NCT05968326",
+    "field": "Estimated primary completion moved earlier",
+    "before": "2031-01-01",
+    "after": "2030-08-13",
+    "detected_at": "2026-12-04T19:03:16Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT05968326"
+  },
+  {
     "id": "a2a5a3304192aadcee",
     "ticker": "BNTX",
     "nct_id": "NCT06892548",
