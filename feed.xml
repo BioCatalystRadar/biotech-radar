@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>BioCatalyst Radar Changes</title>
 <description>Public registry and SEC XBRL snapshot differences; check primary sources.</description>
-<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$IBRX Recruitment status NCT06710288</title>
+<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$BNTX Estimated primary completion moved later NCT06892548</title>
+<guid isPermaLink="false">a2a5a3304192aadcee</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-a2a5a3304192aadcee</link><description>Before: 2028-09; After: 2030-05. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT06892548</description>
+<pubDate>Fri, 04 Dec 2026 09:40:03 +0000</pubDate></item>
+<item><title>$BNTX Enrollment target / count NCT06892548</title>
+<guid isPermaLink="false">aef1eb4b1fbe530537</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-aef1eb4b1fbe530537</link><description>Before: 594; After: 714. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT06892548</description>
+<pubDate>Fri, 04 Dec 2026 09:40:03 +0000</pubDate></item>
+<item><title>$BNTX Primary outcome measure NCT06892548</title>
+<guid isPermaLink="false">f007d0900b2d7cd554</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-f007d0900b2d7cd554</link><description>Before: Part 1 - Occurrence of dose limiting toxicities (DLTs) by dose level; Part 1 - Occurrence of Treatment-emergent adverse events (TEAEs), serious TEAEs, treatment-related TEAEs, and treatment-related serious TEAEs by dose level; Part 1 - Occurrence of dose interruption, reduction, and treatment discontinuations due to TEAEs by dose level; Part 2 cohorts 1 and 2 - Occurrence of TEAEs, serious TEAEs, treatment-related TEAEs, and treatment-related serious TEAEs by cohort and treatment arm; Part 2 cohorts 1 and 2 - Occurrence of dose interruption, reduction, and treatment discontinuation due to TEAEs by cohort and treatment arm; Part 2 cohorts 1 and 2 - Objective response rate (ORR) by cohort and treatment arm; Part 2 cohorts 3-7 - ORR by cohort; After: Part 1 - Occurrence of dose limiting toxicities (DLTs) by dose level; Part 1 - Occurrence of Treatment-emergent adverse events (TEAEs), serious TEAEs, treatment-related TEAEs, and treatment-related serious TEAEs by dose level; Part 1 - Occurrence of dose interruption, reduction, and treatment discontinuations due to TEAEs by dose level; Part 2 Cohorts 1A, 1B, and 2 - Occurrence of TEAEs, serious TEAEs, treatment-related TEAEs, and treatment-related serious TEAEs by cohort and treatment arm; Part 2 Cohorts 1A, 1B, and 2- Occurrence of dose interruption, reduction, and treatment discontinuation due to TEAEs by cohort and treatment arm; Part 2 Cohorts 1A, 1B, and 2 - Objective response rate (ORR) by cohort and treatment arm; Part 2 cohorts 3-8 - ORR by cohort. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT06892548</description>
+<pubDate>Fri, 04 Dec 2026 09:40:03 +0000</pubDate></item>
+<item><title>$IBRX Recruitment status NCT06710288</title>
 <guid isPermaLink="false">f24297021cd6143579</guid>
 <link>https://biocatalystradar.github.io/biotech-radar/company/ibrx.html#event-f24297021cd6143579</link><description>Before: RECRUITING; After: ACTIVE_NOT_RECRUITING. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT06710288</description>
 <pubDate>Wed, 02 Dec 2026 07:58:22 +0000</pubDate></item>

@@ -1,5 +1,38 @@
 [
   {
+    "id": "a2a5a3304192aadcee",
+    "ticker": "BNTX",
+    "nct_id": "NCT06892548",
+    "field": "Estimated primary completion moved later",
+    "before": "2028-09",
+    "after": "2030-05",
+    "detected_at": "2026-12-04T09:40:03Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT06892548"
+  },
+  {
+    "id": "aef1eb4b1fbe530537",
+    "ticker": "BNTX",
+    "nct_id": "NCT06892548",
+    "field": "Enrollment target / count",
+    "before": 594,
+    "after": 714,
+    "detected_at": "2026-12-04T09:40:03Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT06892548"
+  },
+  {
+    "id": "f007d0900b2d7cd554",
+    "ticker": "BNTX",
+    "nct_id": "NCT06892548",
+    "field": "Primary outcome measure",
+    "before": "Part 1 - Occurrence of dose limiting toxicities (DLTs) by dose level; Part 1 - Occurrence of Treatment-emergent adverse events (TEAEs), serious TEAEs, treatment-related TEAEs, and treatment-related serious TEAEs by dose level; Part 1 - Occurrence of dose interruption, reduction, and treatment discontinuations due to TEAEs by dose level; Part 2 cohorts 1 and 2 - Occurrence of TEAEs, serious TEAEs, treatment-related TEAEs, and treatment-related serious TEAEs by cohort and treatment arm; Part 2 cohorts 1 and 2 - Occurrence of dose interruption, reduction, and treatment discontinuation due to TEAEs by cohort and treatment arm; Part 2 cohorts 1 and 2 - Objective response rate (ORR) by cohort and treatment arm; Part 2 cohorts 3-7 - ORR by cohort",
+    "after": "Part 1 - Occurrence of dose limiting toxicities (DLTs) by dose level; Part 1 - Occurrence of Treatment-emergent adverse events (TEAEs), serious TEAEs, treatment-related TEAEs, and treatment-related serious TEAEs by dose level; Part 1 - Occurrence of dose interruption, reduction, and treatment discontinuations due to TEAEs by dose level; Part 2 Cohorts 1A, 1B, and 2 - Occurrence of TEAEs, serious TEAEs, treatment-related TEAEs, and treatment-related serious TEAEs by cohort and treatment arm; Part 2 Cohorts 1A, 1B, and 2- Occurrence of dose interruption, reduction, and treatment discontinuation due to TEAEs by cohort and treatment arm; Part 2 Cohorts 1A, 1B, and 2 - Objective response rate (ORR) by cohort and treatment arm; Part 2 cohorts 3-8 - ORR by cohort",
+    "detected_at": "2026-12-04T09:40:03Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT06892548"
+  },
+  {
     "id": "f24297021cd6143579",
     "ticker": "IBRX",
     "nct_id": "NCT06710288",
