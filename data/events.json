@@ -1,5 +1,16 @@
 [
   {
+    "id": "26cda837308600fe45",
+    "ticker": "SMMT",
+    "nct_id": "NCT07980687",
+    "field": "Newly observed active study",
+    "before": null,
+    "after": "Ivonescimab and Total Neoadjuvant Therapy for the Treatment of Stage II or III Rectal Cancer, I-TNT Trial",
+    "detected_at": "2026-12-08T21:56:25Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT07980687"
+  },
+  {
     "id": "88ed2441f017256884",
     "ticker": "BNTX",
     "nct_id": "NCT05968326",
