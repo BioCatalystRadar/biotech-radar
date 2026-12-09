@@ -1,5 +1,82 @@
 [
   {
+    "id": "b89db6af28306f73e0",
+    "ticker": "CRSP",
+    "nct_id": "NCT07804004",
+    "field": "Trial phase",
+    "before": "PHASE1/PHASE2",
+    "after": "PHASE1",
+    "detected_at": "2026-12-09T14:51:05Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT07804004"
+  },
+  {
+    "id": "2ac8ee4c52294c5527",
+    "ticker": "CRSP",
+    "nct_id": "NCT07804004",
+    "field": "Recruitment status",
+    "before": "NOT_YET_RECRUITING",
+    "after": "RECRUITING",
+    "detected_at": "2026-12-09T14:51:05Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT07804004"
+  },
+  {
+    "id": "8e299cd9fae6ea3038",
+    "ticker": "IOVA",
+    "nct_id": "NCT06481592",
+    "field": "Enrollment target / count",
+    "before": 60,
+    "after": 20,
+    "detected_at": "2026-12-09T14:51:05Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT06481592"
+  },
+  {
+    "id": "db8ef06a625bf22942",
+    "ticker": "BNTX",
+    "nct_id": "NCT07111520",
+    "field": "Estimated primary completion moved later",
+    "before": "2028-11",
+    "after": "2029-05",
+    "detected_at": "2026-12-09T14:51:05Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT07111520"
+  },
+  {
+    "id": "59503e6e88db89110b",
+    "ticker": "BNTX",
+    "nct_id": "NCT07111520",
+    "field": "Enrollment target / count",
+    "before": 880,
+    "after": 984,
+    "detected_at": "2026-12-09T14:51:05Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT07111520"
+  },
+  {
+    "id": "9b1d4cbe6251e18848",
+    "ticker": "BNTX",
+    "nct_id": "NCT07111520",
+    "field": "Primary outcome measure",
+    "before": "Part 1 - Occurrence of dose limiting toxicities (DLTs) within a participant; Part 1 and Part 2a - Occurrence of treatment emergent adverse events (TEAEs), treatment-related adverse events (TRAE), treatment emergent serious adverse events (TESAE), treatment-related serious adverse events (TRSAE); Part 1 and Part 2a - Occurrence of dose interruption, reduction, and discontinuation due to TEAEs; Part 2a and Part 2b - Objective response rate (ORR)",
+    "after": "Occurrence of dose limiting toxicities (DLTs) within a participant; Occurrence of treatment emergent adverse events (TEAEs), treatment-related adverse events (TRAE), treatment emergent serious adverse events (TESAE), treatment-related serious adverse events (TRSAE); Occurrence of dose interruption, reduction, and discontinuation due to TEAEs; Objective response rate",
+    "detected_at": "2026-12-09T14:51:05Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT07111520"
+  },
+  {
+    "id": "e493221722e2a2b046",
+    "ticker": "BNTX",
+    "nct_id": "NCT07111520",
+    "field": "Primary outcome time frame",
+    "before": "21 days starting on Day 1 of Cycle 1; from the first dose of investigational medicinal product (IMP) up to 90 days after the last dose of IMP or until a new systemic anti-cancer therapy is started, whichever occurs first (up to a maximum of 27 months); from the first dose of IMP up to 90 days after the last dose of IMP or until a new systemic anti-cancer therapy is started, whichever occurs first (up to a maximum of 27 months); from the time of initiation of the first dose of IMP to approximately 36 months",
+    "after": "21 days starting on Day 1 of Cycle 1; From the first dose of investigational medicinal product (IMP) up to 90 days after the last dose of IMP or until a new systemic anti-cancer therapy is started, whichever occurs first (up to a maximum of 27 months); From the first dose of IMP up to 90 days after the last dose of IMP or until a new systemic anti-cancer therapy is started, whichever occurs first (up to a maximum of 27 months); From the time of initiation of the first dose of IMP to approximately 36 months",
+    "detected_at": "2026-12-09T14:51:05Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT07111520"
+  },
+  {
     "id": "26cda837308600fe45",
     "ticker": "SMMT",
     "nct_id": "NCT07980687",

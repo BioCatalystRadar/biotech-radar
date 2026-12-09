@@ -1,7 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>BioCatalyst Radar Changes</title>
 <description>Public registry and SEC XBRL snapshot differences; check primary sources.</description>
-<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$SMMT Newly observed active study NCT07980687</title>
+<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$CRSP Trial phase NCT07804004</title>
+<guid isPermaLink="false">b89db6af28306f73e0</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/crsp.html#event-b89db6af28306f73e0</link><description>Before: PHASE1/PHASE2; After: PHASE1. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07804004</description>
+<pubDate>Wed, 09 Dec 2026 14:51:05 +0000</pubDate></item>
+<item><title>$CRSP Recruitment status NCT07804004</title>
+<guid isPermaLink="false">2ac8ee4c52294c5527</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/crsp.html#event-2ac8ee4c52294c5527</link><description>Before: NOT_YET_RECRUITING; After: RECRUITING. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07804004</description>
+<pubDate>Wed, 09 Dec 2026 14:51:05 +0000</pubDate></item>
+<item><title>$IOVA Enrollment target / count NCT06481592</title>
+<guid isPermaLink="false">8e299cd9fae6ea3038</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/iova.html#event-8e299cd9fae6ea3038</link><description>Before: 60; After: 20. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT06481592</description>
+<pubDate>Wed, 09 Dec 2026 14:51:05 +0000</pubDate></item>
+<item><title>$BNTX Estimated primary completion moved later NCT07111520</title>
+<guid isPermaLink="false">db8ef06a625bf22942</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-db8ef06a625bf22942</link><description>Before: 2028-11; After: 2029-05. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07111520</description>
+<pubDate>Wed, 09 Dec 2026 14:51:05 +0000</pubDate></item>
+<item><title>$BNTX Enrollment target / count NCT07111520</title>
+<guid isPermaLink="false">59503e6e88db89110b</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-59503e6e88db89110b</link><description>Before: 880; After: 984. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07111520</description>
+<pubDate>Wed, 09 Dec 2026 14:51:05 +0000</pubDate></item>
+<item><title>$BNTX Primary outcome measure NCT07111520</title>
+<guid isPermaLink="false">9b1d4cbe6251e18848</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-9b1d4cbe6251e18848</link><description>Before: Part 1 - Occurrence of dose limiting toxicities (DLTs) within a participant; Part 1 and Part 2a - Occurrence of treatment emergent adverse events (TEAEs), treatment-related adverse events (TRAE), treatment emergent serious adverse events (TESAE), treatment-related serious adverse events (TRSAE); Part 1 and Part 2a - Occurrence of dose interruption, reduction, and discontinuation due to TEAEs; Part 2a and Part 2b - Objective response rate (ORR); After: Occurrence of dose limiting toxicities (DLTs) within a participant; Occurrence of treatment emergent adverse events (TEAEs), treatment-related adverse events (TRAE), treatment emergent serious adverse events (TESAE), treatment-related serious adverse events (TRSAE); Occurrence of dose interruption, reduction, and discontinuation due to TEAEs; Objective response rate. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07111520</description>
+<pubDate>Wed, 09 Dec 2026 14:51:05 +0000</pubDate></item>
+<item><title>$BNTX Primary outcome time frame NCT07111520</title>
+<guid isPermaLink="false">e493221722e2a2b046</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-e493221722e2a2b046</link><description>Before: 21 days starting on Day 1 of Cycle 1; from the first dose of investigational medicinal product (IMP) up to 90 days after the last dose of IMP or until a new systemic anti-cancer therapy is started, whichever occurs first (up to a maximum of 27 months); from the first dose of IMP up to 90 days after the last dose of IMP or until a new systemic anti-cancer therapy is started, whichever occurs first (up to a maximum of 27 months); from the time of initiation of the first dose of IMP to approximately 36 months; After: 21 days starting on Day 1 of Cycle 1; From the first dose of investigational medicinal product (IMP) up to 90 days after the last dose of IMP or until a new systemic anti-cancer therapy is started, whichever occurs first (up to a maximum of 27 months); From the first dose of IMP up to 90 days after the last dose of IMP or until a new systemic anti-cancer therapy is started, whichever occurs first (up to a maximum of 27 months); From the time of initiation of the first dose of IMP to approximately 36 months. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07111520</description>
+<pubDate>Wed, 09 Dec 2026 14:51:05 +0000</pubDate></item>
+<item><title>$SMMT Newly observed active study NCT07980687</title>
 <guid isPermaLink="false">26cda837308600fe45</guid>
 <link>https://biocatalystradar.github.io/biotech-radar/company/smmt.html#event-26cda837308600fe45</link><description>Before: None; After: Ivonescimab and Total Neoadjuvant Therapy for the Treatment of Stage II or III Rectal Cancer, I-TNT Trial. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07980687</description>
 <pubDate>Tue, 08 Dec 2026 21:56:25 +0000</pubDate></item>
