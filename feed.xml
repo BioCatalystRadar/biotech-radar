@@ -1,7 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>BioCatalyst Radar Changes</title>
 <description>Public registry and SEC XBRL snapshot differences; check primary sources.</description>
-<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$CRSP Trial phase NCT07804004</title>
+<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$CRSP Trial phase NCT07549698</title>
+<guid isPermaLink="false">7b734fab97da289618</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/crsp.html#event-7b734fab97da289618</link><description>Before: PHASE1/PHASE2; After: PHASE1. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07549698</description>
+<pubDate>Fri, 11 Dec 2026 03:25:55 +0000</pubDate></item>
+<item><title>$IOVA Recruitment status NCT07743723</title>
+<guid isPermaLink="false">58eb3e0a7270a46c17</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/iova.html#event-58eb3e0a7270a46c17</link><description>Before: NOT_YET_RECRUITING; After: RECRUITING. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07743723</description>
+<pubDate>Fri, 11 Dec 2026 03:25:55 +0000</pubDate></item>
+<item><title>$SMMT Newly observed active study NCT07986290</title>
+<guid isPermaLink="false">dee656073a8dcd511c</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/smmt.html#event-dee656073a8dcd511c</link><description>Before: None; After: A Study of Ivonescimab Versus Durvalumab Following Concurrent Chemoradiation Therapy in Patients With Unresectable Stage III Non-Small Cell Lung Cancer (HARMONi-10). Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07986290</description>
+<pubDate>Fri, 11 Dec 2026 03:25:55 +0000</pubDate></item>
+<item><title>$SMMT Newly observed active study NCT07986563</title>
+<guid isPermaLink="false">a2ee798c5cb25edcd3</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/smmt.html#event-a2ee798c5cb25edcd3</link><description>Before: None; After: Treatment With Ivonescimab Plus Chemotherapy for Head and Neck Cancer. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07986563</description>
+<pubDate>Fri, 11 Dec 2026 03:25:55 +0000</pubDate></item>
+<item><title>$CRSP Trial phase NCT07804004</title>
 <guid isPermaLink="false">b89db6af28306f73e0</guid>
 <link>https://biocatalystradar.github.io/biotech-radar/company/crsp.html#event-b89db6af28306f73e0</link><description>Before: PHASE1/PHASE2; After: PHASE1. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07804004</description>
 <pubDate>Wed, 09 Dec 2026 14:51:05 +0000</pubDate></item>

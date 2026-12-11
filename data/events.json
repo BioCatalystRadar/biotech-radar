@@ -1,5 +1,49 @@
 [
   {
+    "id": "7b734fab97da289618",
+    "ticker": "CRSP",
+    "nct_id": "NCT07549698",
+    "field": "Trial phase",
+    "before": "PHASE1/PHASE2",
+    "after": "PHASE1",
+    "detected_at": "2026-12-11T03:25:55Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT07549698"
+  },
+  {
+    "id": "58eb3e0a7270a46c17",
+    "ticker": "IOVA",
+    "nct_id": "NCT07743723",
+    "field": "Recruitment status",
+    "before": "NOT_YET_RECRUITING",
+    "after": "RECRUITING",
+    "detected_at": "2026-12-11T03:25:55Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT07743723"
+  },
+  {
+    "id": "dee656073a8dcd511c",
+    "ticker": "SMMT",
+    "nct_id": "NCT07986290",
+    "field": "Newly observed active study",
+    "before": null,
+    "after": "A Study of Ivonescimab Versus Durvalumab Following Concurrent Chemoradiation Therapy in Patients With Unresectable Stage III Non-Small Cell Lung Cancer (HARMONi-10)",
+    "detected_at": "2026-12-11T03:25:55Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT07986290"
+  },
+  {
+    "id": "a2ee798c5cb25edcd3",
+    "ticker": "SMMT",
+    "nct_id": "NCT07986563",
+    "field": "Newly observed active study",
+    "before": null,
+    "after": "Treatment With Ivonescimab Plus Chemotherapy for Head and Neck Cancer",
+    "detected_at": "2026-12-11T03:25:55Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT07986563"
+  },
+  {
     "id": "b89db6af28306f73e0",
     "ticker": "CRSP",
     "nct_id": "NCT07804004",
