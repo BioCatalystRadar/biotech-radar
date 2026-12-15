@@ -1,5 +1,16 @@
 [
   {
+    "id": "5526fb54e82cfc6489",
+    "ticker": "BEAM",
+    "nct_id": "NCT07993401",
+    "field": "Newly observed active study",
+    "before": null,
+    "after": "A Study to Evaluate the Safety and Efficacy of BEAM-304 in Patients With Phenylketonuria (PKU)",
+    "detected_at": "2026-12-15T07:39:38Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT07993401"
+  },
+  {
     "id": "7b734fab97da289618",
     "ticker": "CRSP",
     "nct_id": "NCT07549698",
