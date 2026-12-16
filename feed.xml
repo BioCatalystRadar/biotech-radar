@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>BioCatalyst Radar Changes</title>
 <description>Public registry and SEC XBRL snapshot differences; check primary sources.</description>
-<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$IOVA Enrollment target / count NCT04614103</title>
+<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$IOVA Enrollment target / count NCT05686226</title>
+<guid isPermaLink="false">fdb999199dc957933a</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/iova.html#event-fdb999199dc957933a</link><description>Before: 20; After: 40. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT05686226</description>
+<pubDate>Wed, 16 Dec 2026 19:55:02 +0000</pubDate></item>
+<item><title>$SMMT Estimated primary completion moved later NCT05382442</title>
+<guid isPermaLink="false">717242ed5221074f78</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/smmt.html#event-717242ed5221074f78</link><description>Before: 2026-05-15; After: 2027-12-30. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT05382442</description>
+<pubDate>Wed, 16 Dec 2026 19:55:02 +0000</pubDate></item>
+<item><title>$BNTX Exited active-trial set NCT06150183</title>
+<guid isPermaLink="false">e629beb38f0a71af5d</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-e629beb38f0a71af5d</link><description>Before: ACTIVE_NOT_RECRUITING; After: TERMINATED. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT06150183</description>
+<pubDate>Wed, 16 Dec 2026 19:55:02 +0000</pubDate></item>
+<item><title>$IOVA Enrollment target / count NCT04614103</title>
 <guid isPermaLink="false">cf024ff607edf1bdbd</guid>
 <link>https://biocatalystradar.github.io/biotech-radar/company/iova.html#event-cf024ff607edf1bdbd</link><description>Before: 170; After: 260. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT04614103</description>
 <pubDate>Wed, 16 Dec 2026 04:44:56 +0000</pubDate></item>

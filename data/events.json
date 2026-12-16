@@ -1,5 +1,38 @@
 [
   {
+    "id": "fdb999199dc957933a",
+    "ticker": "IOVA",
+    "nct_id": "NCT05686226",
+    "field": "Enrollment target / count",
+    "before": 20,
+    "after": 40,
+    "detected_at": "2026-12-16T19:55:02Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT05686226"
+  },
+  {
+    "id": "717242ed5221074f78",
+    "ticker": "SMMT",
+    "nct_id": "NCT05382442",
+    "field": "Estimated primary completion moved later",
+    "before": "2026-05-15",
+    "after": "2027-12-30",
+    "detected_at": "2026-12-16T19:55:02Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT05382442"
+  },
+  {
+    "id": "e629beb38f0a71af5d",
+    "ticker": "BNTX",
+    "nct_id": "NCT06150183",
+    "field": "Exited active-trial set",
+    "before": "ACTIVE_NOT_RECRUITING",
+    "after": "TERMINATED",
+    "detected_at": "2026-12-16T19:55:02Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT06150183"
+  },
+  {
     "id": "cf024ff607edf1bdbd",
     "ticker": "IOVA",
     "nct_id": "NCT04614103",
