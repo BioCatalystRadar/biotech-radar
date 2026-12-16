@@ -1,5 +1,16 @@
 [
   {
+    "id": "cf024ff607edf1bdbd",
+    "ticker": "IOVA",
+    "nct_id": "NCT04614103",
+    "field": "Enrollment target / count",
+    "before": 170,
+    "after": 260,
+    "detected_at": "2026-12-16T04:44:56Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT04614103"
+  },
+  {
     "id": "5526fb54e82cfc6489",
     "ticker": "BEAM",
     "nct_id": "NCT07993401",

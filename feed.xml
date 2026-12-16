@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>BioCatalyst Radar Changes</title>
 <description>Public registry and SEC XBRL snapshot differences; check primary sources.</description>
-<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$BEAM Newly observed active study NCT07993401</title>
+<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$IOVA Enrollment target / count NCT04614103</title>
+<guid isPermaLink="false">cf024ff607edf1bdbd</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/iova.html#event-cf024ff607edf1bdbd</link><description>Before: 170; After: 260. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT04614103</description>
+<pubDate>Wed, 16 Dec 2026 04:44:56 +0000</pubDate></item>
+<item><title>$BEAM Newly observed active study NCT07993401</title>
 <guid isPermaLink="false">5526fb54e82cfc6489</guid>
 <link>https://biocatalystradar.github.io/biotech-radar/company/beam.html#event-5526fb54e82cfc6489</link><description>Before: None; After: A Study to Evaluate the Safety and Efficacy of BEAM-304 in Patients With Phenylketonuria (PKU). Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07993401</description>
 <pubDate>Tue, 15 Dec 2026 07:39:38 +0000</pubDate></item>
