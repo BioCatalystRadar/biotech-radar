@@ -1,5 +1,16 @@
 [
   {
+    "id": "d52870880e37766e5a",
+    "ticker": "SMMT",
+    "nct_id": "NCT07877194",
+    "field": "Recruitment status",
+    "before": "NOT_YET_RECRUITING",
+    "after": "RECRUITING",
+    "detected_at": "2026-12-18T16:14:26Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT07877194"
+  },
+  {
     "id": "fdb999199dc957933a",
     "ticker": "IOVA",
     "nct_id": "NCT05686226",
