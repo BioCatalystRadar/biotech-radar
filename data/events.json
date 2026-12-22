@@ -1,5 +1,16 @@
 [
   {
+    "id": "2c43cf7268bf7d31a6",
+    "ticker": "BNTX",
+    "nct_id": "NCT04486378",
+    "field": "Exited active-trial set",
+    "before": "ACTIVE_NOT_RECRUITING",
+    "after": "TERMINATED",
+    "detected_at": "2026-12-22T17:33:10Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT04486378"
+  },
+  {
     "id": "4d8b30afee69b08ccc",
     "ticker": "IBRX",
     "nct_id": "NCT07756593",

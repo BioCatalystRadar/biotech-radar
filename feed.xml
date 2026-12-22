@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>BioCatalyst Radar Changes</title>
 <description>Public registry and SEC XBRL snapshot differences; check primary sources.</description>
-<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$IBRX Estimated primary completion moved later NCT07756593</title>
+<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$BNTX Exited active-trial set NCT04486378</title>
+<guid isPermaLink="false">2c43cf7268bf7d31a6</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-2c43cf7268bf7d31a6</link><description>Before: ACTIVE_NOT_RECRUITING; After: TERMINATED. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT04486378</description>
+<pubDate>Tue, 22 Dec 2026 17:33:10 +0000</pubDate></item>
+<item><title>$IBRX Estimated primary completion moved later NCT07756593</title>
 <guid isPermaLink="false">4d8b30afee69b08ccc</guid>
 <link>https://biocatalystradar.github.io/biotech-radar/company/ibrx.html#event-4d8b30afee69b08ccc</link><description>Before: 2029-04-14; After: 2029-06-14. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT07756593</description>
 <pubDate>Mon, 21 Dec 2026 19:49:13 +0000</pubDate></item>
