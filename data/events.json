@@ -1,5 +1,71 @@
 [
   {
+    "id": "8a5749f3dc229fe1e5",
+    "ticker": "CGON",
+    "nct_id": "NCT06111235",
+    "field": "Estimated primary completion moved earlier",
+    "before": "2026-11",
+    "after": "2026-10-26",
+    "detected_at": "2026-12-28T20:49:19Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT06111235"
+  },
+  {
+    "id": "fd2a8a4621a0dc9fe9",
+    "ticker": "CGON",
+    "nct_id": "NCT06111235",
+    "field": "Completion date classification",
+    "before": "ESTIMATED",
+    "after": "ACTUAL",
+    "detected_at": "2026-12-28T20:49:19Z",
+    "importance": "medium",
+    "source_url": "https://clinicaltrials.gov/study/NCT06111235"
+  },
+  {
+    "id": "fa6068f3195116303b",
+    "ticker": "SMMT",
+    "nct_id": "NCT06940518",
+    "field": "Recruitment status",
+    "before": "RECRUITING",
+    "after": "ACTIVE_NOT_RECRUITING",
+    "detected_at": "2026-12-28T20:49:19Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT06940518"
+  },
+  {
+    "id": "e04becb2ddb00962cb",
+    "ticker": "BNTX",
+    "nct_id": "NCT07893054",
+    "field": "Recruitment status",
+    "before": "NOT_YET_RECRUITING",
+    "after": "RECRUITING",
+    "detected_at": "2026-12-28T20:49:19Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT07893054"
+  },
+  {
+    "id": "5f417feefeb3dc53cd",
+    "ticker": "BNTX",
+    "nct_id": "NCT05150691",
+    "field": "Recruitment status",
+    "before": "RECRUITING",
+    "after": "ACTIVE_NOT_RECRUITING",
+    "detected_at": "2026-12-28T20:49:19Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT05150691"
+  },
+  {
+    "id": "ad97b6d8ef4e8a8d69",
+    "ticker": "BNTX",
+    "nct_id": "NCT05432583",
+    "field": "Exited active-trial set",
+    "before": "ACTIVE_NOT_RECRUITING",
+    "after": "COMPLETED",
+    "detected_at": "2026-12-28T20:49:19Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT05432583"
+  },
+  {
     "id": "2c43cf7268bf7d31a6",
     "ticker": "BNTX",
     "nct_id": "NCT04486378",
