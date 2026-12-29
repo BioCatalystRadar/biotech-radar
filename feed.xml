@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>BioCatalyst Radar Changes</title>
 <description>Public registry and SEC XBRL snapshot differences; check primary sources.</description>
-<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$CGON Estimated primary completion moved earlier NCT06111235</title>
+<link>https://biocatalystradar.github.io/biotech-radar/</link><item><title>$BNTX Exited active-trial set NCT04083599</title>
+<guid isPermaLink="false">4fc8f9caf7e4f80726</guid>
+<link>https://biocatalystradar.github.io/biotech-radar/company/bntx.html#event-4fc8f9caf7e4f80726</link><description>Before: ACTIVE_NOT_RECRUITING; After: COMPLETED. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT04083599</description>
+<pubDate>Tue, 29 Dec 2026 17:59:14 +0000</pubDate></item>
+<item><title>$CGON Estimated primary completion moved earlier NCT06111235</title>
 <guid isPermaLink="false">8a5749f3dc229fe1e5</guid>
 <link>https://biocatalystradar.github.io/biotech-radar/company/cgon.html#event-8a5749f3dc229fe1e5</link><description>Before: 2026-11; After: 2026-10-26. Observed difference; verify primary source: https://clinicaltrials.gov/study/NCT06111235</description>
 <pubDate>Mon, 28 Dec 2026 20:49:19 +0000</pubDate></item>

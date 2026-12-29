@@ -1,5 +1,16 @@
 [
   {
+    "id": "4fc8f9caf7e4f80726",
+    "ticker": "BNTX",
+    "nct_id": "NCT04083599",
+    "field": "Exited active-trial set",
+    "before": "ACTIVE_NOT_RECRUITING",
+    "after": "COMPLETED",
+    "detected_at": "2026-12-29T17:59:14Z",
+    "importance": "high",
+    "source_url": "https://clinicaltrials.gov/study/NCT04083599"
+  },
+  {
     "id": "8a5749f3dc229fe1e5",
     "ticker": "CGON",
     "nct_id": "NCT06111235",
